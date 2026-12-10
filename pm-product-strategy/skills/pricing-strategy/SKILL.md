@@ -79,6 +79,13 @@ Think step by step. Save as markdown. Flag any assumptions that need validation 
 
 ---
 
+### Local Context Rules (Korea)
+
+- Write the output in Korean unless the user asks otherwise. Quote prices in KRW and state whether VAT is included (Korean consumer prices are usually VAT-inclusive).
+- Start from the cost floor (including VAT, card/platform fees, labor overhead), then competitor prices, then customer value. Compute margins and break-even in code or a spreadsheet.
+- Tag every price input: `[확인]`, `[견적]`, `[벤치마크]`, `[추정]`.
+- Flag as **critical** when contribution margin is negative at the proposed price.
+
 ### Further Reading
 
 - [Product Pricing Strategies 101](https://www.productcompass.pm/p/product-pricing-strategies-101)

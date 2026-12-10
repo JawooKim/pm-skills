@@ -116,6 +116,13 @@ Lean Canvas (Ash Maurya) is a startup-focused adaptation of the Business Model C
 
 ---
 
+## Local Context Rules (Korea)
+
+- Write the canvas in Korean unless the user asks otherwise. Costs and revenue in KRW with units.
+- Fill the canvas only after customer, market and competitor evidence exists; leave a box as 미확인 rather than inventing content.
+- Tag numbers in Cost Structure, Revenue Streams and Key Metrics: `[확인]`, `[견적]`, `[벤치마크]`, `[추정]`, `[제안자 주장]`.
+- Cost Structure must include VAT, card/platform fees, and labor overhead (4대보험, 퇴직급여).
+
 ### Further Reading
 
 - [Startup Canvas: Product Strategy and a Business Model for a New Product](https://www.productcompass.pm/p/startup-canvas)

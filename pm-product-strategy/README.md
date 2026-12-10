@@ -2,9 +2,10 @@
 
 Product strategy skills for PMs: vision, strategy canvas, startup canvas, value propositions, lean canvas, business model canvas, SWOT, PESTLE, Ansoff Matrix, Porter's Five Forces, pricing, and monetization.
 
-## Skills (12)
+## Skills (13)
 
 - **ansoff-matrix** — Generate an Ansoff Matrix analysis mapping growth strategies across market penetration, market development, product development, and diversification.
+- **biz-feasibility-review** — Run a gated feasibility review of a new business idea or an inbound proposal (Korean context: source tags, KRW, Korean data sources) and produce a go/no-go decision memo.
 - **business-model** — Generate a Business Model Canvas with all 9 building blocks.
 - **lean-canvas** — Generate a Lean Canvas business model with sections for problem, solution, metrics, cost structure, UVP, unfair advantage, channels, segments, and revenue.
 - **monetization-strategy** — Brainstorm 3-5 monetization strategies with audience fit, risks, and validation experiments.
