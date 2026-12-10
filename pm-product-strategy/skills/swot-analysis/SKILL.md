@@ -94,3 +94,9 @@ What external factors could negatively impact us?
 - Update SWOT quarterly or when market conditions change
 - Use SWOT to inform product roadmap, partnerships, and resource allocation
 - Opportunities and threats should consider both current and emerging dynamics
+
+## Local Context Rules (Korea)
+
+- Write the output in Korean unless the user asks otherwise.
+- Build the SWOT only after market, customer and competitor evidence has been gathered. Every item must point to evidence (`[확인]`, `[벤치마크]`, `[추정]`); a SWOT with no evidence is opinion and should say so.
+- Include Korean regulatory and policy factors (permits, data/privacy law, government support programs) in Opportunities and Threats where relevant.

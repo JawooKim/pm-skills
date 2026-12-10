@@ -6,7 +6,7 @@
 
 # PM Skills Marketplace: The AI Operating System for Better Product Decisions
 
-> 72 PM skills and 42 chained workflows across 9 plugins. Claude Code, Cowork, and more. From discovery to strategy, execution, launch, growth, and shipping AI-built code. 
+> 73 PM skills and 42 chained workflows across 9 plugins. Claude Code, Cowork, and more. From discovery to strategy, execution, launch, growth, and shipping AI-built code. 
 
 ![PM Skills marketplace: skills, commands, and all 9 plugins at a glance](.docs/images/plugins.png)
 
@@ -183,11 +183,11 @@ Commands:
 </details>
 
 <details>
-<summary><strong>2. pm-product-strategy</strong> — Vision, business models, pricing, competitive landscape (12 skills, 5 commands)</summary>
+<summary><strong>2. pm-product-strategy</strong> — Vision, business models, pricing, competitive landscape (13 skills, 5 commands)</summary>
 
 Product strategy, vision, business models, pricing, and macro environment analysis. Covers the full strategic toolkit from vision crafting through competitive landscape scanning.
 
-**Skills (12):**
+**Skills (13):**
 
 - `product-strategy` — Comprehensive 9-section Product Strategy Canvas (vision → defensibility)
 - `startup-canvas` — Startup Canvas combining Product Strategy (9 sections) + Business Model — an alternative to BMC and Lean Canvas for new products
@@ -201,6 +201,7 @@ Product strategy, vision, business models, pricing, and macro environment analys
 - `pestle-analysis` — Macro environment: Political, Economic, Social, Technological, Legal, Environmental
 - `porters-five-forces` — Competitive forces analysis (rivalry, suppliers, buyers, substitutes, new entrants)
 - `ansoff-matrix` — Growth strategy mapping across markets and products
+- `biz-feasibility-review` — Gated feasibility review and go/no-go decision memo for new or proposed businesses (Korean context)
 
 **Commands (5):**
 

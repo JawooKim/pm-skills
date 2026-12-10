@@ -104,6 +104,13 @@ For each of the 5 competitors:
 
 ---
 
+## Local Context Rules (Korea)
+
+- Write the output in Korean unless the user asks otherwise. Prices in KRW, VAT basis stated.
+- Include Korean competitors and substitutes (including offline, public-sector and free alternatives), not only global players.
+- Tag every claim about a competitor: `[확인]` with a link, `[벤치마크]`, or `[추정]`. If no source is found, write 미확인 instead of guessing.
+- Useful Korean sources: company sites and price pages, DART filings, Naver search/blog/cafe reviews, app store reviews, news.
+
 ### Further Reading
 
 - [Market Research: Advanced Techniques](https://www.productcompass.pm/p/market-research-advanced-techniques)

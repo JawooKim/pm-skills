@@ -82,6 +82,14 @@ If the user provides market research, industry reports, financial data, or compe
 
 ---
 
+## Local Context Rules (Korea)
+
+- Write the output in Korean unless the user asks otherwise. Use KRW with the unit in each table title (원/천원/백만원).
+- Tag every number: `[확인]` official statistics/filings (link required), `[견적]` real quote, `[벤치마크]` comparable case (source required), `[추정]` assumption (one-line rationale), `[제안자 주장]` unverified figure from a proposer.
+- Prefer Korean sources: KOSIS and the Economic Census (통계청), 소상공인 상권정보, DART filings, KIET and industry association reports, KESS for education, Naver DataLab for search demand. State the year and basis (nominal/real, VAT included or not).
+- Do the arithmetic in code or a spreadsheet and show the formula (customers × price × frequency). Never present a guessed total as a finding; mark unknowns as 미확인 with how to verify.
+- Flag as **critical** when SOM cannot reach the user's target revenue.
+
 ### Further Reading
 
 - [Market Research: Advanced Techniques](https://www.productcompass.pm/p/market-research-advanced-techniques)

@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+### pm-product-strategy
+
+- Added **biz-feasibility-review**: gated feasibility review (proposal audit, screening, customer, market, competition, business model, finance, risk, execution, decision) with a weighted scorecard, critical flags that cannot be averaged away, red-team questions and a Korean decision-memo template.
+- **lean-canvas**, **pricing-strategy** and **swot-analysis** gain Korean local-context rules: Korean output, KRW with VAT basis, source tags on every number, evidence before frameworks.
+
+### pm-market-research
+
+- **market-sizing** and **competitor-analysis** gain the same Korean local-context rules, with Korean data sources and a critical flag when SOM misses the revenue target.
+
 ## v2.3.0 — 2026-11-08
 
 ### pm-execution
